@@ -1,5 +1,5 @@
 
-In this lab, you're going to learn how to use the [Bootstrap](https://getbootstrap.com/) library to build a menu for a website. 
+In this lab, you're going to learn how to use the [Bootstrap](https://getbootstrap.com/) library to build a menu for a website and to layout content in a grid.
 
 ## Preface
 
@@ -85,4 +85,24 @@ If you use this color, you will notice that now the text is a little faint on th
 }
 ```
 
+## Using the grid system for layout
+
+Bootstrap uses a [grid system](https://getbootstrap.com/docs/4.1/layout/grid/)for layout. This will let you organize your content into rows and columns. For example, on the home page, you can use the following to center an image in a single column:
+
+```
+  <div class="container">
+    <div class="row">
+      <div class="col-lg">
+        <img src="/images/horses.jpg">
+      </div>
+    </div>
+  </div>
+```
+
+You will want to add a style to ensure the image fits in the container:
+
+```
+img {
+  width: 100%;
+}
 ```
