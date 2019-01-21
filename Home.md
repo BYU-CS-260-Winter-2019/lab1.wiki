@@ -17,3 +17,18 @@ Visit the [Introduction](https://getbootstrap.com/docs/4.1/getting-started/intro
 </head>
 ```
 This will give you all of Bootstrap's CSS files. We will *not* use Bootstrap's JavaScript functionality for this lab, but you are welcome to learn about it and use it to add additional features if you would like.
+
+## Use a Menu
+
+On the Bootstrap Introduction page, click on "Components" in the menu on the left, then "Navbar", and you will see Bootstrap's instructions on how to create a menu. Their menu is *responsive*, meaning it will automatically change to a mobile menu when you use a phone, or use the widescreen version if you have enough space.
+
+Scroll down to the [Nav section](https://getbootstrap.com/docs/4.1/components/navbar/#nav) and copy the code you see there. Place it in `index.html`, right after the `body` tag.
+
+Start a Python web server:
+
+```
+python3 -m http.server
+```
+
+and view your page in a browser. You should see this:
+
