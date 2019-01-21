@@ -1,6 +1,6 @@
-In this part of the lab, you'll learn how to use the Bootstrap grid system to layout content.
+In this part of the lab, you'll learn how to use a variety of grid systems to layout content.
 
-## Using the grid system for layout
+## Using the Bootstrap grid
 
 Bootstrap uses a [grid system](https://getbootstrap.com/docs/4.1/layout/grid/)for layout. This will let you organize your content into rows and columns. For example, on the home page, you can use the following to center an image in a single column:
 
@@ -23,3 +23,18 @@ img {
 ```
 
 Play with some of the styles on the Bootstrap site to try out different numbers of columns.
+
+For example, if you want to layout photos on your portfolio page, you can manually place them into rows and columns.
+
+## Using CSS Flexbox and Grid
+
+An alternative is to use the CSS Flexbox or Grid. I recommend reading a good article about this:
+
+* [The ultimate CSS battle: Grid vs Flexbox](https://hackernoon.com/the-ultimate-css-battle-grid-vs-flexbox-d40da0449faf)
+* [CSS Grid VS Flexbox: A Practical Comparison](https://tutorialzine.com/2017/03/css-grid-vs-flexbox)
+
+## Masonry
+
+Sometimes you will have a variety of images with different sizes. In this case, it can be helpful to use a masonry layout. You can do this with pure CSS. 
+
+* [Creating a CSS-only Responsive Masonry](https://w3bits.com/css-masonry/)
