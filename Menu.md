@@ -16,7 +16,19 @@ Visit the [Introduction](https://getbootstrap.com/docs/4.1/getting-started/intro
   <title>Your title here</title>
 </head>
 ```
-This will give you all of Bootstrap's CSS files. We will *not* use Bootstrap's JavaScript functionality for this lab, but you are welcome to learn about it and use it to add additional features if you would like.
+This will give you all of Bootstrap's CSS files. 
+
+Next, copy the `script` tags and place them at the bottom of your `body` tag, so they look like this:
+
+```
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+</body>
+
+```
+
+These `script` tags contain links to JavaScript code that switches to a different menu system when you browse your site from a mobile device. We call this *responsive design*.
 
 ## Use a Menu
 
@@ -84,6 +96,12 @@ If you use this color, you will notice that now the text is a little faint on th
   color: #fff;
 }
 ```
+## Test for responsive design
+
+While viewing your site in a browser, open the developer tools. On Firefox, for example, this is under `Web Developer:Toggle Tools``. Look for the small icon that shows a mobile phone and a tablet. If you click this, you can test your site and see how it would look on a phone or tablet.
+
+* [Responsive design in Firefox](https://developer.mozilla.org/en-US/docs/Tools/Responsive_Design_Mode)
+* [Responsive design in Chrome](https://developers.google.com/web/tools/chrome-devtools/device-mode/)
 
 ## On your own
 
