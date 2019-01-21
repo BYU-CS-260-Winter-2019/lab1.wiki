@@ -67,6 +67,10 @@ and this CSS grid:
   width: 100%;
 }
 ```
+Here is a screenshot:
+
+![screenshot of grid layout for portfolio](lab1/images/screenshots/portfolio-grid.png       )
+
 
 ## Masonry
 
