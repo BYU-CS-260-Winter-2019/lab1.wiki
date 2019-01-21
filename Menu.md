@@ -44,7 +44,7 @@ python3 -m http.server
 
 and view your page in a browser. You should see this:
 
-[[https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/navbar-default.png|alt=navbar-default]]
+![screenshot of default Bootstrap navbar](https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/navbar-default.png)
 
 ## Customize the content of the menu
 
