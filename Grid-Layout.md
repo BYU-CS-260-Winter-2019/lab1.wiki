@@ -77,3 +77,7 @@ Here is a screenshot:
 Sometimes you will have a variety of images with different sizes. In this case, it can be helpful to use a masonry layout. You can do this with pure CSS. 
 
 * [Creating a CSS-only Responsive Masonry](https://w3bits.com/css-masonry/)
+
+I followed this and got the following result:
+
+[https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/portfolio-masonry.png](screenshot of portfolio using a CSS masonry layout)
