@@ -106,3 +106,6 @@ img {
   width: 100%;
 }
 ```
+## On your own
+
+Modify your menu and home page to look how you want.
