@@ -32,3 +32,30 @@ python3 -m http.server
 
 and view your page in a browser. You should see this:
 
+[[https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/navbar-default.png|alt=navbar-default]]
+
+## Customize the content of the menu
+
+The Bootstrap menu includes a "brand" for your website. The HTML looks like this:
+
+```
+<a class="navbar-brand" href="#">Navbar</a>
+```
+
+Change this to whatever you would like.
+
+The menu also includes a set of links to different pages. They are in an unordered list -- a `ul` element. Find these and change them so that they link to the pages in this lab. For example, you can include a link to your portfolio like this:
+
+```
+        <li class="nav-item">
+          <a class="nav-link" href="/pages/portfolio.html">Portfolio</a>
+        </li>
+```
+
+Notice that you need to change the `href` attribute to link to your page. All pages start with "/", meaning the top folder of your site. 
+
+You will need to likewise change all the other links, so that you have working links for `Home`, `About`, `Contact`, and `Reviews`. You probably don't want any disabled links, so be sure to remove the `disabled` CSS class that is included in the default setup. You can use the `active` CSS class to indicate which link is the one for the current page.
+
+Note, when you navigate to your other pages, they will be empty, and not even have a menu on them. We will get the menu working nicely first, then copy it to the other pages. Later, we will show you how to setup a system where you can write code for the menu in one place and then have it appear on all the pages of your site.
+
+## Customize the style of the menu
