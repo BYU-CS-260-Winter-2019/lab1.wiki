@@ -33,6 +33,41 @@ An alternative is to use the CSS Flexbox or Grid. I recommend reading a good art
 * [The ultimate CSS battle: Grid vs Flexbox](https://hackernoon.com/the-ultimate-css-battle-grid-vs-flexbox-d40da0449faf)
 * [CSS Grid VS Flexbox: A Practical Comparison](https://tutorialzine.com/2017/03/css-grid-vs-flexbox)
 
+For example, I laid out images with this HTML:
+
+```
+  <section class="portfolio">
+    <div class="image">
+      <img src="/images/emma-senior.jpg" />
+    </div>
+    <div class="image">
+      <img src="/images/DSC_0025.JPG" />
+    </div>
+    <div class="image">
+      <img src="/images/DSC_0087.JPG" />
+    </div>
+    <div class="image">
+      <img src="/images/20141005_142107.jpg" />
+    </div>
+...
+```
+
+and this CSS grid:
+
+```
+/* Image Grid */
+.portfolio {
+  display: grid;
+  grid-template: auto auto auto auto auto / 1fr 1fr 1fr;
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+}
+
+.image img {
+  width: 100%;
+}
+```
+
 ## Masonry
 
 Sometimes you will have a variety of images with different sizes. In this case, it can be helpful to use a masonry layout. You can do this with pure CSS. 
