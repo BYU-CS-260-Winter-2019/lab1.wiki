@@ -33,6 +33,8 @@ An alternative is to use the CSS Flexbox or Grid. I recommend reading a good art
 * [The ultimate CSS battle: Grid vs Flexbox](https://hackernoon.com/the-ultimate-css-battle-grid-vs-flexbox-d40da0449faf)
 * [CSS Grid VS Flexbox: A Practical Comparison](https://tutorialzine.com/2017/03/css-grid-vs-flexbox)
 
+There is also a very good practice site called [CSS Grid Garden](http://cssgridgarden.com/) that will teach you all the details of how to use a grid graphically.
+
 For example, I laid out images with this HTML:
 
 ```
