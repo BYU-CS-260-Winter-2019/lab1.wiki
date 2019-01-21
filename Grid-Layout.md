@@ -80,4 +80,4 @@ Sometimes you will have a variety of images with different sizes. In this case, 
 
 I followed this and got the following result:
 
-[https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/portfolio-masonry.png](screenshot of portfolio using a CSS masonry layout)
+![screenshot of portfolio using a CSS masonry layout](https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/portfolio-masonry.png)
