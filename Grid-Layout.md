@@ -69,7 +69,7 @@ and this CSS grid:
 ```
 Here is a screenshot:
 
-![screenshot of grid layout for portfolio](lab1/images/screenshots/portfolio-grid.png       )
+![screenshot of grid layout for portfolio](https://github.com/BYU-CS-260-Winter-2019/lab1/blob/master/images/screenshots/portfolio-grid.png)
 
 
 ## Masonry
