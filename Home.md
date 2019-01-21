@@ -11,8 +11,8 @@ Visit the [Introduction](https://getbootstrap.com/docs/4.1/getting-started/intro
 
 ```
 <head>
-  <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+  <link rel="stylesheet" href="/styles.css" />
   <title>Your title here</title>
 </head>
 ```
@@ -42,7 +42,7 @@ The Bootstrap menu includes a "brand" for your website. The HTML looks like this
 <a class="navbar-brand" href="#">Navbar</a>
 ```
 
-Change this to whatever you would like.
+Change this to whatever you would like. Many sites put a logo here.
 
 The menu also includes a set of links to different pages. They are in an unordered list -- a `ul` element. Find these and change them so that they link to the pages in this lab. For example, you can include a link to your portfolio like this:
 
@@ -59,3 +59,30 @@ You will need to likewise change all the other links, so that you have working l
 Note, when you navigate to your other pages, they will be empty, and not even have a menu on them. We will get the menu working nicely first, then copy it to the other pages. Later, we will show you how to setup a system where you can write code for the menu in one place and then have it appear on all the pages of your site.
 
 ## Customize the style of the menu
+
+Scroll down to the [Color Schemes](https://getbootstrap.com/docs/4.1/components/navbar/#color-schemes) section of the page and you will see that Bootstrap has some built-in color schemes you can choose from. Try changing the class on your `navbar` element to try different color schemes.
+
+You can also change the menu to use whatever color scheme you like. All you have to do is set a style in `styles.css` that overrides the scheme you are using. For example:
+
+```
+/* Menu */
+.bg-dark {
+  background-color: #7DD3D8 !important;
+}
+```
+
+Note that you need to use the modifier `!important` to override the style in this case, since Bootstrap sets this as important.
+
+If you use this color, you will notice that now the text is a little faint on the background of the menu. If you right click on the menu text and choose `Inspect Element`, you can see the CSS rules that Bootstrap is using. You can copy these and change them, such as:
+
+```
+.navbar-dark .navbar-nav .nav-link:focus, .navbar-dark .navbar-nav .nav-link:hover {
+  color: #333;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+}
+```
+
+```
